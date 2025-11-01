@@ -1,0 +1,10 @@
+Date: 31/10/2025
+Time: 22:3
+Phone Number: +917350629125
+Message: Hey 👋 this is an automated WhatsApp message sent instantly using Python!
+--------------------
+Date: 31/10/2025
+Time: 22:18
+Phone Number: +917350629125
+Message: 🌆 Evening reminder — have a great day ahead!
+--------------------
